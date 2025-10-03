@@ -1,0 +1,1 @@
+echo "GRAPHICS PLACEHOLDER - Social media designs will be created and added here" > social_media_designs.txt

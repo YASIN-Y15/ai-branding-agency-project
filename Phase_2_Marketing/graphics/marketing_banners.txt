@@ -1,0 +1,1 @@
+echo "GRAPHICS PLACEHOLDER - Marketing banners in progress" > marketing_banners.txt
